@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": ["27WK27235M.com.drawnblank.app"],
+        "appID": "27WK27235M.com.drawnblank.app",
+        "components": [{ "/": "/c/*" }],
+        "paths": ["/c/*"]
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drawn Blank</title>
+<link rel="icon" href="/icon.png">
+<link rel="stylesheet" href="/style.css">
+<meta name="robots" content="noindex">
+</head>
+<body>
+<main>
+<img class="icon" src="/icon.png" alt="Drawn Blank app icon">
+<h1 id="title">Nothing to see here.</h1>
+<p id="text">That page doesn't exist.</p>
+<p id="soon" hidden><span class="tag">Coming soon to iPhone</span></p>
+<p><a href="/">What is Drawn Blank?</a></p>
+<script>
+(function () {
+  var path = location.pathname;
+  var copy;
+  if (/^\/c\/[^\/]+\/?$/.test(path)) {
+    copy = ["A friend challenged you.", "They drew something from memory and want you to try, without peeking. You'll need the Drawn Blank app to play. If you have it, open this link on your iPhone."];
+  } else {
+    var daily = path.match(/^\/d\/(\d{1,6})\/?$/);
+    if (daily) copy = ["Daily #" + daily[1] + ". Can you do better?", "Someone drew this one from memory. Drawn Blank gives you an everyday thing to draw, then shows you the real one beside yours."];
+  }
+  if (!copy) return;
+  document.getElementById("title").textContent = copy[0];
+  document.getElementById("text").textContent = copy[1];
+  document.getElementById("soon").hidden = false;
+})();
+</script>
+<footer>
+<p><a href="/">Drawn Blank</a> · <a href="/privacy.html">Privacy policy</a> · <a href="mailto:support@middlesunset.com">support@middlesunset.com</a></p>
+<p>&copy; 2026 Middle Sunset LLC</p>
+</footer>
+</main>
+</body>
+</html>
